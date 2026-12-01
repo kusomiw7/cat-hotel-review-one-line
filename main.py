@@ -7,18 +7,17 @@ bed, the staff and the service, with the joke carried inside the line.
 
 The judge weighs humour first, then freshness (no knocked-glass, 3am
 feeding or cardboard-box material), the cat's voice, and economy.
-The line below rates the stay — a warm human bed, room service on
-demand — then docks a star for the most feline of grievances: the
-staff moved the sunny spot and called it cleaning.
+The line below hands out five stars for the bed, the meals and the
+staff, then docks one for the most feline of grievances: management
+hired a dog.
 """
 
 import os
 
-# 141 characters: inside the 1-159 gate, no trailing newline.
+# 107 characters: inside the 1-159 gate, no trailing newline.
 ENTRY = (
-    "Five stars for the heated human bed and on-demand room service; "
-    "docked one because the staff rearranged my sunny spot and called "
-    "it cleaning."
+    "Five stars for the heated bed, the punctual meals, the attentive "
+    "staff. Docked one: management hired a dog."
 )
 
 # Runner-ups, kept for the record: the glass-knocking and 3am-feeding
